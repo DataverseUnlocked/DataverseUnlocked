@@ -1,14 +1,14 @@
 # 💫 Hi👋, Vikas here!
 **A passionate Data Scientist || Data Analyst || ML Engineer from India**
 
-Email Me 👉 ✉️ **vikasthakur929@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **vikasthakur92936@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** AI Development
 - 🌱 **I’m currently learning:** AI Ops
 - 👯 **I’m looking to collaborate on:** Any fun project to learn new tech stack
 - 🤔 **I’m looking for help with:** None atm
 - 💬 **Ask me about:** Collaboration, Tech Support, Data and AI/ML
-- 📫 **How to reach me:** vikasthakur929@gmail.com
+- 📫 **How to reach me:** vikasthakur92936@gmail.com
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I Love Chess as well!
   
